@@ -33,6 +33,7 @@ Anthropic's certification program covers four credentials delivered through Pear
 - [claude-architect-exam-prep](https://github.com/avidevelops/claude-architect-exam-prep) — Community guide built from a detailed Q&A thread of Architect exam-style questions, breaking down multi-agent architectures, context management, tool design, and batch processing.
 - [Ravikiran Srinivasulu — CCAO-F Study Guide](https://ravikirans.com/claude-certified-associate-foundations-study-guide/) — Free study guide for the Associate exam, organised by exam domain.
 - [Tutorials Dojo — CCAO-F Study Guide](https://tutorialsdojo.com/ccao-f-claude-certified-associate-foundations-study-guide/) — Free study guide for the Associate exam from the AWS-certification prep publisher, with paid practice exams also available.
+- [claude-certifications-study-guides-2026](https://github.com/AntonioMiglio/claude-certifications-study-guides-2026) — Free PDF study guides for all five Claude certifications (CCAO-F, CCDV-F, CCDV-P, CCAR-F, CCAR-P), updated for the December 2026 exams, with 390 original mock-exam questions and explained answers.
 
 ## Paid Courses & Practice Tests
 
